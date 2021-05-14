@@ -39,6 +39,12 @@ public override async Task<bool> Start()
 }
 ```
 
+## Publishing your plugin
+
+Because ViLA has its own dependencies, it's important not to publish your plugin with any clashing dependencies. The easiest way to do this is to [specify a manifest file](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) when running dotnet publish. You can use plugin_manifest.xml in the root of this repository for exactly this purpose.
+
+Check out the [publish command used](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader/blob/2bcdb0fb15f123c156fbdd4274ab92f500b2b9ff/.github/workflows/prerelease-publish.yml#L25) in DCS-BIOS reader to see an example of this.
+
 ## Examples
 
 For an example of a plugin, check out [DCS-BIOS Reader](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader).
