@@ -1,0 +1,42 @@
+The power of ViLA lies in its extensibility; on its own, ViLA really doesn't do anything useful.
+
+## What is a plugin?
+
+A plugin is a set of .dll files that tell ViLA to do things with information. Plugins can do things like [read data from dcs-bios](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader), read system resource usage, read from game log files, or just about anything else you can think of!
+
+## Who can make a plugin?
+
+Anybody can! See [Writing a plugin](writing-a-plugin) for more information.
+
+## Installing Plugins
+
+Plugin installation is very straightforward. If the plugin author has done everything right, you should only have to copy files into a folder named `Plugins/`.
+
+When installed, your ViLA install directory should look like this.
+```
+ViLA/
+|-- Configuration/
+|   `-- config.json
+|-- Plugins/
+|   |-- Plugin A/
+|   |   |-- <dll files>
+|   |   `-- manifest.txt
+|   `-- Plugin B/
+|       |-- <dll files>
+|       `-- manifest.txt
+`-- ViLA.exe
+```
+
+## Run ViLA
+
+That's it! ViLA will autodetect any new plugins on next run, and will log when it has loaded them.
+
+## Troubleshooting
+
+### ViLA crashes on launch after installing a plugin!
+
+Contact the plugin author. There is likely an issue with their plugin, their published dependencies, or their manifest.txt file.
+
+### ViLA doesn't say that it loaded my plugin!
+
+Make sure your plugin is in its own directory within the Plugins/ directory. Make sure a manifest file is present. ViLA will only look for plugins located at `Plugins/../manifest.txt`.
