@@ -25,6 +25,14 @@ The schema provides syntax checking and makes editing much easier when using a s
 
 The devices are the PIDs of the Virpil devices you have, and the actions you want to map to each device. The PID should be in hex format. You can check the PID of your device in the Profile tab within the VPC Software Suite.
 
+Known PID hex codes:
+
+| Device | Hex PID |
+| --- | --- |
+| Control Panel #1 | `0259` |
+| Control Panel #2 | `825B` |
+| CM2 Throttle | `8193` |
+
 ### Actions
 
 The actions define what should change in response to a particular event. A sample action might look like this:
