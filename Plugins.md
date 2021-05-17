@@ -4,6 +4,12 @@ The power of ViLA lies in its extensibility; on its own, ViLA really doesn't do 
 
 A plugin is a set of .dll files that tell ViLA to do things with information. Plugins can do things like [read data from dcs-bios](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader), read system resource usage, read from game log files, or just about anything else you can think of!
 
+## Known plugins
+
+| Name | Description |
+| --- | --- |
+| [DCS-BIOS Reader](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader) | Sends events based on data output from DCS-BIOS |
+
 ## Who can make a plugin?
 
 Anybody can! See [Writing a plugin](writing-a-plugin) for more information.
