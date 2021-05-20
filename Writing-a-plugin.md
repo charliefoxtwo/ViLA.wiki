@@ -39,6 +39,17 @@ public override async Task<bool> Start()
 }
 ```
 
+## Sending data
+
+There are multiple methods that can be used to send data back to ViLA. These are:
+ - `SendData` : sends int/long data
+ - `SendString` : sends string data
+ - `SendFloat` : sends single-precision floating-point data
+ - `SendBool` : sends boolean data
+ - `SendTrigger` : sends simply the id
+
+Calling any one of these for your data will send the data back to ViLA for processing. Generally you should only be calling one.
+
 ## Publishing your plugin
 
 Because ViLA has its own dependencies, it's important not to publish your plugin with any clashing dependencies. The easiest way to do this is to [specify a manifest file](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) when running dotnet publish. You can use plugin_manifest.xml in the root of this repository for exactly this purpose.
