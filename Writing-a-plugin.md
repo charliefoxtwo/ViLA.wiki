@@ -9,6 +9,18 @@ No exceptions here. If you're not sure how to do this:
 
 Make sure you install the [.NET 5 SDK](https://dotnet.microsoft.com/download) if you haven't already.
 
+## Plugins must contain a `manifest.json` file
+
+The `manifest.json` file should be packaged at the root of your plugin and should resemble the following. Currently only github api links are supported for providing releases. The only required field is `entrypoint`; all other fields are optional.
+
+```json5
+{
+    "entrypoint": "MyPlugin.dll", // The dll containing your plugin
+    "version": "1.0.0", // the version of your plugin
+    "releases": "https://api.github.com/repos/charliefoxtwo/ViLA-Sample-Plugin/releases" // github api link to the plugin's releases
+}
+```
+
 ## Plugins must contain a class which inherits `ViLA.PluginBase`
 
 [`ViLA.PluginBase`](https://github.com/charliefoxtwo/ViLA-PluginBase) is a [NuGet package](https://www.nuget.org/packages/ViLA.PluginBase/) which contains the base class that all plugins must inherit.
@@ -22,7 +34,7 @@ If you like, your plugin class may have a **parameterless** constructor. However
 The `Start` method should start a thread that runs your plugin in the background, and then return whether or not that start was successful.
 
 Don't do this:
-```
+```c#
 public override async Task<bool> Start()
 {
     // BAD! DO NOT DO THIS
@@ -31,7 +43,7 @@ public override async Task<bool> Start()
 ```
 
 Instead, consider:
-```
+```c#
 public override async Task<bool> Start()
 {
     ThreadPool.QueueUserWorkItem(...);
@@ -58,4 +70,4 @@ Check out the [publish command used](https://github.com/charliefoxtwo/ViLA-DCS-B
 
 ## Examples
 
-For an example of a plugin, check out [DCS-BIOS Reader](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader).
+For an example of a plugin, check out the [Sample Plugin](https://github.com/charliefoxtwo/ViLA-Sample-Plugin). For something more practical, check out [DCS-BIOS Reader](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader).
