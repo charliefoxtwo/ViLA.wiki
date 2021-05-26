@@ -9,10 +9,17 @@ The basic structure of a config.json file is like so:
     "$schema": "https://raw.githubusercontent.com/charliefoxtwo/ViLA/develop/ViLA/Configuration/Schema/ActionConfiguration.json.schema",
     // devices, identified by hex code PID 
     "devices": {
-        "825B": [
-            // array of actions for the device
-            // ...
-        ]
+        "825B": {
+            "OnBoard": {
+                "1": [
+                    // array of actions to take for LED #1
+                ]
+                // other leds...
+            },
+            "SlaveBoard": {
+                // actions for slaved board
+            }
+        }
     }
 }
 ```
@@ -27,11 +34,12 @@ The devices are the PIDs of the Virpil devices you have, and the actions you wan
 
 Known PID hex codes:
 
-| Device | Hex PID |
-| --- | --- |
-| Control Panel #1 | `0259` |
-| Control Panel #2 | `825B` |
-| CM2 Throttle | `8193` |
+| Device | Hex PID | Alternate PID |
+| --- | --- | --- |
+| Control Panel #1 | `0259` |  |
+| Control Panel #2 | `825B` | `025B` |
+| CM2 Throttle | `8193` |  |
+| CM3 Throttle | `8194` | `0194` |
 
 ### Actions
 
@@ -47,13 +55,6 @@ The actions define what should change in response to a particular event. A sampl
         "value": 1,
         // how to compare the sent value to this value (<sent> <comparator> <value>)
         "comparator": "EqualTo"
-    },
-    // the target led to change, if successful
-    "target": {
-        // led number
-        "ledNumber": 1,
-        // location of led
-        "boardType": "OnBoard"
     }
 }
 ```
@@ -67,5 +68,3 @@ This action is one you might use for the [DCS-BIOS reader](https://github.com/ch
 | `trigger.id`         | The string id to check the conditional for. Refer to the plugin documentation for more information on which ids you should be using.                                                                                    |
 | `trigger.value`      | The value on the right hand of the comparison statement.                                                                                                                                                                |
 | `trigger.comparator` | The comparator to use in the comparison statement.                                                                                                                                                                      |
-| `target.ledNumber`   | The LED number to modify. You can use the VPC Software Suite or VPC LED tool to figure out the number of the LED you're looking to modify                                                                               |
-| `target.boardType`   | Use `OnBoard` if the LED is on the board plugged in, `SlaveBoard` if the LED is on a board that is plugged in to the board that is plugged in, and `Default` if you want to reset the LED color to the profile default. |
