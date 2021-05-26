@@ -8,6 +8,7 @@ A plugin is a set of .dll files that tell ViLA to do things with information. Pl
 
 | Name | Description |
 | --- | --- |
+| [Sample](https://github.com/charliefoxtwo/ViLA-Sample-Plugin) | Lights up LEDs based on configured interval - good for testing or if you're bored |
 | [DCS-BIOS Reader](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader) | Sends events based on data output from DCS-BIOS |
 
 ## Who can make a plugin?
@@ -41,8 +42,8 @@ That's it! ViLA will autodetect any new plugins on next run, and will log when i
 
 ### ViLA crashes on launch after installing a plugin!
 
-Contact the plugin author. There is likely an issue with their plugin, their published dependencies, or their manifest.txt file.
+Contact the plugin author. There is likely an issue with their plugin, their published dependencies, or their manifest.json file.
 
 ### ViLA doesn't say that it loaded my plugin!
 
-Make sure your plugin is in its own directory within the Plugins/ directory. Make sure a manifest file is present. ViLA will only look for plugins located at `Plugins/../manifest.txt`.
+Make sure your plugin is in its own directory within the Plugins/ directory. Make sure a manifest file is present. ViLA will only look for plugins located at `Plugins/../manifest.json`.
