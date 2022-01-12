@@ -7,7 +7,7 @@
 > Want to configure what ViLA does? Check out [Configuration](Configuration).
 >
 > Looking to extend ViLA's functionality yourself? Check out [Writing a plugin](Writing-a-plugin).
-
+>
 > [![Discord](https://img.shields.io/discord/840762843917582347?style=flat-square)](https://discord.gg/rWAF3AdsKT) Need help, or just want to get in touch? Join us on discord!
 
 
