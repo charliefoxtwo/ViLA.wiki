@@ -23,14 +23,16 @@ When installed, your ViLA install directory should look like this.
 ```
 ViLA/
 |-- Configuration/
+|   |-- PluginAConfiguration/
+|   |   `-- <optional configuration files>
 |   `-- config.json
 |-- Plugins/
 |   |-- Plugin A/
 |   |   |-- <dll files>
-|   |   `-- manifest.txt
+|   |   `-- manifest.json
 |   `-- Plugin B/
 |       |-- <dll files>
-|       `-- manifest.txt
+|       `-- manifest.json
 `-- ViLA.exe
 ```
 
@@ -42,8 +44,8 @@ That's it! ViLA will autodetect any new plugins on next run, and will log when i
 
 ### ViLA crashes on launch after installing a plugin!
 
-Contact the plugin author. There is likely an issue with their plugin, their published dependencies, or their manifest.json file.
+Contact the plugin author. There is likely an issue with their plugin, their published dependencies, or their `manifest.json` file.
 
 ### ViLA doesn't say that it loaded my plugin!
 
-Make sure your plugin is in its own directory within the Plugins/ directory. Make sure a manifest file is present. ViLA will only look for plugins located at `Plugins/../manifest.json`.
+Make sure your plugin is in its own directory within the `Plugins/` directory. Make sure a manifest file is present. ViLA will only look for plugins located at `Plugins/../manifest.json`.
