@@ -26,7 +26,29 @@ ViLA (**Vi**rpil **L**ED **A**utomator) is an extensible tool for configuring yo
 
 #### Does ViLA support additional conditional logic like AND, OR, etc?
 
-Not at this time. Maybe at some point in the future though!
+The latest prerelease version currently supports `AND`, `OR`, `XOR`, and `NOT`. 
+
+Here is a sample `AND` action, which will set the LED to red only when _all_ triggers within the array succeed (in this case, when `c` equals `1` _and_ `d` equals `1`):
+```json
+{
+    "color": "ff0000",
+    "trigger": {
+        "value": [
+            {
+                "id": "c",
+                "value": 1,
+                "comparator": "EqualTo"
+            },
+            {
+                "id": "d",
+                "value": 1,
+                "comparator": "EqualTo"
+            }
+        ],
+        "comparator": "And"
+    }
+},
+```
 
 #### Does ViLA support more complex actions, like flashing a light in response to an action?
 
