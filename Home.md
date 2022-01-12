@@ -52,4 +52,4 @@ Here is a sample `AND` action, which will set the LED to red only when _all_ tri
 
 #### Does ViLA support more complex actions, like flashing a light in response to an action?
 
-Not directly, no. You can get creative with the plugin and the Ids in your config.json file, but generally speaking this is not officially supported at this time. Again, maybe at some point in the future!
+Not directly, no. You can get creative with the plugin and the Ids in your config.json file, but generally speaking this is not officially supported at this time. Maybe at some point in the future!
