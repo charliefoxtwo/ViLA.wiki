@@ -10,6 +10,7 @@ A plugin is a set of .dll files that tell ViLA to do things with information. Pl
 | --- | --- |
 | [Sample](https://github.com/charliefoxtwo/ViLA-Sample-Plugin) | Lights up LEDs based on configured interval - good for testing or if you're bored |
 | [DCS-BIOS Reader](https://github.com/charliefoxtwo/ViLA-DCS-BIOS-Reader) | Sends events based on data output from DCS-BIOS |
+| [SimConnect Reader](https://github.com/pieterwasalreadytaken/ViLA-SimConnect-Reader) | Sends events based on data output from SimConnect (for MSFS and other flight sims) |
 
 ## Who can make a plugin?
 
