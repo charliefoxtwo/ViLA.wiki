@@ -1,13 +1,13 @@
 ViLA is built on plugins, and without great plugins ViLA wouldn't really be a thing. Ultimately you'll have to decide what your plugin will do, but once you do this page should help you out.
 
-## Plugins must be .NET 5 class libraries
+## Plugins must be .NET 6 class libraries
 
 No exceptions here. If you're not sure how to do this:
 
  - [Visual Studio](https://docs.microsoft.com/en-us/dotnet/core/tutorials/library-with-visual-studio)
  - [Console/Terminal](https://docs.microsoft.com/en-us/dotnet/core/tutorials/library-with-visual-studio-code)
 
-Make sure you install the [.NET 5 SDK](https://dotnet.microsoft.com/download) if you haven't already.
+Make sure you install the [.NET 6 SDK](https://dotnet.microsoft.com/download) if you haven't already.
 
 ## Plugins must contain a `manifest.json` file
 
@@ -54,11 +54,8 @@ public override async Task<bool> Start()
 ## Sending data
 
 There are multiple methods that can be used to send data back to ViLA. These are:
- - `SendData` : sends int/long data
- - `SendString` : sends string data
- - `SendFloat` : sends single-precision floating-point data
- - `SendBool` : sends boolean data
- - `SendTrigger` : sends simply the id
+ - `Send` : sends any data
+ - `SendAction` : sends simply the id
 
 Calling any one of these for your data will send the data back to ViLA for processing. Generally you should only be calling one.
 
