@@ -18,7 +18,7 @@ Anybody can! See [Writing a plugin](writing-a-plugin) for more information.
 
 ## Installing Plugins
 
-Plugin installation is very straightforward. If the plugin author has done everything right, you should only have to copy files into a folder named `Plugins/`.
+Plugin installation is very straightforward. If the plugin author has done everything right, you should only have to copy files into the Plugins/ folder, and move the Plugin Configuration folder into the Configuration/ folder.
 
 When installed, your ViLA install directory should look like this.
 ```
