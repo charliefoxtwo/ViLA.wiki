@@ -26,7 +26,7 @@ ViLA/
 |-- Configuration/
 |   |-- PluginAConfiguration/
 |   |   `-- <optional configuration files>
-|   `-- config.json
+|   `-- ViLA.json
 |-- Plugins/
 |   |-- Plugin A/
 |   |   |-- <dll files>
